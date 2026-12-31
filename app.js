@@ -1,4 +1,7 @@
 
+let students = JSON.parse(localStorage.getItem('sharos_students')) || [];
+let fees = JSON.parse(localStorage.getItem('sharos_fees')) || [];
+let results = JSON.parse(localStorage.getItem('sharos_results')) || [];
 
 let settings = JSON.parse(localStorage.getItem('sharos_settings')) || {
     name: "শ্যারস এডুকেশন সেন্টার এন্ড হাই স্কুল",
